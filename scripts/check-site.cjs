@@ -27,6 +27,8 @@ const server=http.createServer((req,res)=>{
    for(const id of ['train-bridge','chicken-rabbit']){
     await p.locator('a.cover[href="./'+id+'/"]').click()
     await p.waitForSelector('a.brand')
+    // The logo is static, but lesson.js creates the navigation after it loads.
+    await p.locator('nav button').nth(5).waitFor({state:'attached',timeout:30000})
     assert.equal(await p.locator('nav button').count(),6)
     await p.locator('.listen').first().click()
     await p.locator('nav button').nth(2).click()
