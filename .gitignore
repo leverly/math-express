@@ -1,0 +1,10 @@
+.DS_Store
+._*
+node_modules/
+dist/
+offline/
+checks/
+publish/
+output/
+*.log
+.build/

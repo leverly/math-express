@@ -1,0 +1,228 @@
+header{inset-inline:2.35%}
+nav{gap:3px;padding:6px}
+nav button{padding:0 clamp(8px,1vw,18px);gap:6px;font-size:clamp(14px,1.12vw,17px);min-height:44px}
+nav button b{width:22px;height:22px}
+#steps [aria-current]{background:#116aca}
+#steps .done[aria-current] b{background:#e2ffe7;color:#057c60}
+#steps button:not([aria-current]).done{color:#13685f}
+#topic{top:max(94px,13.7%)}
+#facts{margin-top:12px}
+#hint{max-width:min(57vw,650px)}
+#console{width:min(1060px,93%)}
+#go{gap:8px}
+#deck{padding:19px 24px}
+#deck .formula{line-height:1.3}
+.mission,.labelled,.pair,.timeEntry,.control,.runLabel,.response,.mix,.barForm,.resultText,.passInfo{display:flex;align-items:center;gap:12px}
+.mission{gap:15px;text-align:left}
+.mission>i{border-radius:20px;width:60px;height:60px;display:grid;place-items:center;font-size:27px;color:#105ba8;background:#e2f2ff}
+.mission strong{font-size:22px;display:block;letter-spacing:.4px}
+.mission small,.resultText small,.passInfo small,.labelled small{font-size:15px;color:#506880;font-weight:650;display:block;line-height:1.45}
+.mission strong+small{margin-top:3px}
+.stepBtn{font-size:21px;flex-direction:row-reverse;padding:0 25px;min-height:59px}
+#deck .filmButton{color:#1b588c;background:#e6f2ff}
+#deck .choice{padding:0 20px;min-width:87px}
+#deck .picked{color:white;background:#156aca;border-color:#105bb2;box-shadow:0 4px 0 #08458f}
+#deck .btn:disabled{opacity:.53;box-shadow:none}
+#deck .btn{min-height:54px}
+#deck #go{min-height:58px}
+.timeEntry{font-size:18px;font-weight:700;gap:7px;white-space:nowrap}
+.timeEntry input{border:2px solid #a9c5df;font:800 23px system-ui;width:100px;border-radius:15px;height:55px;color:#0960a7;text-align:center;background:#f9fcff;user-select:text;-webkit-user-select:text}
+.timeEntry input::placeholder{font-size:17px;color:#426386;font-weight:650}
+.timeEntry input:focus{border-color:#1c75c8}
+#deck .btn.primary{color:#362908}
+.labelled,.passInfo,.resultText{align-items:flex-start;flex-direction:column;gap:3px;font-size:21px;font-weight:800}
+.resultText strong{font-size:23px}
+.resultText span{color:#1165be}
+.resultText small span{color:#126c55;font-weight:800}
+.labelled b{font-size:23px;color:#145f9f}
+.labelled small{display:block}
+.labelled b i{font-style:normal;color:#086f69}
+#deck .calc{font-size:23px;line-height:1.5;white-space:nowrap}
+#deck .slot{min-width:55px;display:inline-block;padding:3px 9px;font-size:22px}
+#deck .stamp{width:74px;height:74px;flex:none;font-size:15px}
+.barForm{align-items:flex-start;flex-direction:column;gap:4px}
+.barForm small{font-size:15px;color:#416078;font-weight:600}
+#deck .memory{color:#00694c}
+.btn.tiny{font-size:16px;min-width:70px}
+.btn .ico{pointer-events:none}
+.trial{justify-content:space-between;gap:16px}
+.trial .btn{font-size:18px}
+.response .entry{height:48px}
+#deck .pass{justify-content:flex-start;gap:26px}
+#deck .passInfo b{font-size:20px}
+#deck .passInfo small{font-size:15px}
+#deck .passInfo{min-width:255px}
+.passInfo em:after{height:28%;bottom:10%}
+#deck .stub{padding-right:22px}
+#deck .playback{flex:1;display:flex;gap:12px;align-items:center}
+#deck .track{height:10px;background:#dbe8f3;border-radius:20px;overflow:hidden;flex:1}
+#deck .track b{display:block;background:#1683d5;border-radius:20px;height:100%;width:0}
+#deck .metric span{white-space:nowrap}
+#deck .metric+.metric{min-width:101px}
+#deck .metric{min-width:94px}
+#deck .measure .metric{min-width:78px}
+#deck .strip small{font-size:14px}
+#deck .choice{border-radius:15px}
+#deck .subtle{color:#245e84;font-size:16px;font-weight:700}
+dialog{border:none;box-shadow:0 12px 75px #001b41aa;border-radius:23px;background:#fbfdff;color:#123757;padding:0;max-height:96vh;width:min(92vw,1080px,145vh)}
+dialog::backdrop{background:#051b32bd;backdrop-filter:blur(6px)}
+dialog>div{display:flex;justify-content:space-between;align-items:center;padding:4px 9px 4px 21px;font-size:18px}
+dialog button{font-size:29px;width:48px;height:48px;color:#254567}
+video{display:block;width:100%;aspect-ratio:16/9;background:#112d51}
+@media(max-width:1280px){
+ #lab span{display:none}#lab{padding:0}
+ #steps button{font-size:15px;padding:0 9px;gap:5px}
+ #deck{padding:17px 21px}
+}
+@media(max-width:1050px){
+ #steps button{font-size:14px;padding:0 8px;gap:4px;min-height:40px}
+ #steps button b{font-size:12px;width:20px;height:20px}
+ #steps{gap:0;padding:4px}
+ .brand>svg{width:48px}
+ .brand strong{font-size:20px}.brand small{font-size:11px}
+ #full{display:none}
+ #deck .btn{font-size:17px;padding:0 15px}
+ #deck .choice{padding:0 16px;min-width:75px}
+ #deck .stub{display:none}
+ #deck .pass{gap:12px}
+ #deck .passInfo b,.resultText strong{font-size:19px}
+ #deck .calc{font-size:20px}
+ #deck .metric{min-width:78px}
+ #deck .strip small{font-size:12px}
+ .timeEntry input{width:85px}
+ .mission strong,.labelled b{font-size:20px}
+}
+@media(max-width:915px){
+ .tools .glass{min-width:40px;min-height:40px}
+ #steps button{padding:0 6px;font-size:13px}
+ #steps button b{display:none}
+ #steps button:not([aria-current]).done{background:#ceefe4}
+ #steps button.done{border-radius:24px}
+ #deck .btn{font-size:16px;min-height:48px;padding:0 12px}
+ #deck .choice{min-width:68px;padding-inline:13px}
+ #deck{padding:15px 16px}
+ .mission>i{display:none}
+ .mission strong{font-size:19px}
+ .mission small,#deck .barForm small,.resultText small,.labelled small{font-size:14px}
+ .timeEntry input{font-size:18px;width:73px;height:49px;border-radius:13px}
+ .timeEntry input::placeholder{font-size:14px}
+ #deck .calc{font-size:18px}
+ #deck .stamp{display:none}
+ .row{gap:12px}
+ #deck .pass{flex:none}
+ #deck .metric+.metric{min-width:83px}
+ #deck .strip small{font-size:12px}
+}
+@media(max-width:740px) and (min-height:541px){
+ #steps{top:calc(100% + 8px);padding:4px;width:100%;gap:1px;border-radius:18px}
+ #steps button{display:flex;flex-direction:column;gap:1px;padding:4px 0;flex:1;font-size:clamp(11px,3.1vw,14px);border-radius:14px;min-height:43px;letter-spacing:0}
+ #steps button b{display:grid;font-size:11px;width:18px;height:18px}
+ #steps button b svg{width:14px}
+ header{inset-inline:3%}
+ #topic{top:max(130px,16%)}
+ #facts{margin-top:8px}
+ #console{width:94%}
+ #hint{max-width:100%}
+ .row{flex-wrap:wrap;justify-content:center;gap:12px}
+ #deck{padding:14px 10px 15px}
+ .mission,.resultText,.barForm,.labelled{width:100%;align-items:center;text-align:center;justify-content:center}
+ .mission strong,.resultText strong,.labelled b{font-size:18px}
+ #deck .btn,#deck #go{min-height:44px;font-size:16px;padding:0 13px;border-radius:13px}
+ #deck .btn.icon{padding:0;width:44px}
+ #deck .stepBtn{font-size:17px}
+ #deck .choice{padding-inline:12px;min-width:63px}
+ #deck .timeEntry{gap:4px;font-size:15px}
+ #deck .timeEntry input{height:46px;width:75px;font-size:18px;border-radius:12px}
+ .mission small,.resultText small,.labelled small,#deck .barForm small{font-size:13px}
+ .trial,.response,.pair{justify-content:center;flex-wrap:wrap;gap:10px}
+ .trial .labelled{display:none}
+ .trial .response{flex-basis:100%;gap:8px}
+ #deck .calc{font-size:17px;gap:3px}
+ #deck .slot{min-width:31px;font-size:16px;padding:3px 6px}
+ #deck .strip small{font-size:11px}
+ #deck .pass{justify-content:center;flex:0 0 100%;text-align:center}
+ #deck .passInfo{align-items:center;min-width:0}
+ #deck .passInfo b{font-size:17px}
+ #deck .passInfo small{font-size:13px}
+ #deck .playback{min-width:88%;justify-content:center}
+ #deck .metric{min-width:62px}
+ #deck .measure .metric{min-width:55px}
+ #deck .metric+.metric{min-width:72px}
+ #deck .strip input{height:42px}
+ #deck .strip{min-height:43px}
+ #deck .row.weigh{gap:6px}
+ #deck .row.weigh .mini{font-size:0;padding:0}
+ .row.longChoices>.labelled{display:none}
+ #deck .tunnelInput{gap:10px}
+}
+@media(max-width:365px){
+ #deck .btn,#deck #go{padding:0 10px;font-size:14px}
+ #deck .choice{padding-inline:8px;min-width:52px}
+ #deck .timeEntry input{width:61px}
+ #deck .trial .response{gap:6px}
+ #deck .metric{min-width:53px}#deck .metric+.metric{min-width:64px}
+ #deck .metric output{font-size:20px}
+ .mission strong,.resultText strong{font-size:16px}
+ #deck .calc{font-size:15px}
+ .trial .timeEntry input::placeholder{font-size:13px}
+}
+@media(max-height:760px){
+ #deck{padding-block:13px}
+ #topic{top:max(78px,12.4%)}
+ #deck .btn{min-height:48px}
+}
+@media(max-height:760px) and (max-width:740px) and (min-height:541px){
+ #topic{top:124px}
+ #deck{padding:10px 8px 12px}
+ #deck .btn,#deck #go{min-height:41px}
+}
+@media(max-height:630px) and (max-width:740px) and (min-height:541px){
+ #steps button{min-height:35px}
+ #steps button b{display:none}
+ #topic{top:107px}
+ #deck .row{gap:8px}
+ #deck .btn,#deck #go{min-height:37px}
+ #facts{font-size:12px;margin-top:4px}
+ #hint{font-size:12px}
+}
+@media(max-height:600px) and (min-aspect-ratio:1/1){
+ header{top:6px}#steps button b{display:none}
+ #steps button{padding:0 7px;min-height:32px;font-size:13px}
+ #topic{top:51px}
+ #deck{padding:5px 12px 8px}
+ #deck .btn,#deck #go{min-height:35px;font-size:14px;padding-inline:10px}
+ #deck .btn.icon{padding:0}
+ #deck .row{gap:8px}
+ .labelled b,.mission strong,.resultText strong,#deck .passInfo b{font-size:16px}
+ .mission small,.resultText small,.labelled small,#deck .passInfo small,#deck .barForm small{font-size:12px}
+ .timeEntry input{height:36px;font-size:17px;width:72px;border-radius:10px}
+ #deck .choice{padding:0 10px;min-width:55px}
+ #deck .calc{font-size:16px}
+ #deck .slot{font-size:16px;min-width:31px}
+ #deck .metric,#deck .metric+.metric{min-width:63px}
+ .mission>i{display:none}
+ .mission{gap:0}
+ #hint{max-width:65vw}
+}
+@media(max-height:540px) and (max-width:700px){
+ .brand>svg{width:33px}.brand strong{font-size:14px}
+ #steps button{font-size:12px;padding-inline:5px}
+ #steps{gap:0}
+ .trial .labelled{display:none}
+ .trial{justify-content:center}
+ #deck .btn{padding-inline:9px}
+ #deck .passInfo{min-width:0}
+}
+.trial .choice{transition:transform .1s}
+#deck .choice.picked{background:#115dad;color:#fff}
+@media(max-width:380px) and (min-height:541px){
+ #deck.ticket .actions{gap:6px}
+ #deck.ticket .btn{padding:0 9px;font-size:14px}
+}
+@media(max-width:740px) and (min-height:541px){
+ #deck.ticket .actions{gap:6px}
+ #deck.ticket .btn{padding-inline:9px}
+}
+@media(min-width:916px) and (max-width:976px){#steps button{padding-inline:5px;font-size:13px}.brand>svg{width:40px}}
+@media(min-width:1281px) and (max-width:1349px){#lab span{display:none}#lab{padding:0}}
+@media(min-width:741px) and (max-width:780px){#steps button{font-size:12px;padding-inline:5px}}

@@ -1,0 +1,11 @@
+{
+  "name": "math-express",
+  "private": true,
+  "scripts": {
+    "setup": "npm ci --prefix lessons/train-bridge && npm ci --prefix lessons/chicken-rabbit",
+    "build": "node scripts/build.cjs",
+    "covers": "node scripts/covers.cjs",
+    "test": "npm --prefix lessons/train-bridge test && npm --prefix lessons/chicken-rabbit test",
+    "test:site": "node scripts/check-site.cjs"
+  }
+}

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>鸡兔同笼 · 实验单与教师提问页</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html{font:12pt/1.6 'PingFang SC','Microsoft YaHei',sans-serif;color:#16394c;-webkit-print-color-adjust:exact}
+body,h1,h2,h3,p,figure{margin:0}
+section{height:297mm;width:210mm;padding:13mm 16mm;position:relative;break-after:page}
+section:last-child{break-after:auto}
+header,footer,.pair,.marks,.summary,.row{display:flex;align-items:center;justify-content:space-between}
+header{font-size:10.5pt;color:#135e56;padding-bottom:3mm;border-bottom:1.8pt solid #167860}
+header b{font-size:12pt}
+header i,.num{background:#067761;color:white;text-align:center;display:inline-block;min-width:7mm;height:7mm;line-height:7mm;border-radius:50%;font-style:normal;font-weight:750;margin-right:1.6mm}
+header i{background:#ffd464;color:#5d3813}
+h1{font-size:24pt;line-height:1.25;letter-spacing:.04em;margin-bottom:2mm}
+h2{font-size:14.2pt;margin:5.2mm 0 1.6mm;color:#104942}
+h3{font-size:11.6pt;color:#07594c}
+footer{font-size:9.8pt;position:absolute;bottom:10mm;left:16mm;right:16mm;color:#54716b;border-top:1px solid #b7d6ca;padding-top:2.5mm}
+.hero{padding:5mm 0 1mm;display:flex;align-items:center;justify-content:space-between}
+.hero p{font-size:11.7pt}
+.hero svg{width:50mm}
+b{font-weight:760}
+.line{display:inline-block;width:13mm;border-bottom:1px solid #4c7472;margin:0 1mm;vertical-align:baseline}
+.long{width:26mm}
+p{line-height:1.7}
+.green,.warm{background:#edf8f4;border-radius:3mm;padding:3mm 4mm;margin-top:2.5mm}
+.warm{background:#fff5d4}
+.marks{gap:1.5mm;margin:3mm 0 1mm}
+.pad{display:grid;flex:1;justify-items:center;gap:2mm;border:1.2px solid #9abbb4;padding:1.4mm 0 3mm;border-radius:3mm}
+.pad span{color:#36655e;font-weight:700;font-size:10pt}
+.pad b{display:flex;gap:2mm}
+.pad b i{height:4.6mm;width:4.6mm;border:1.2px dashed #789b92;border-radius:50%}
+.pad b:first-of-type i{border:1.4px solid #704920;background:#ffe191}
+.write{height:9mm;border-bottom:1px solid #adc3c2;display:inline-block;flex:1;margin-left:3mm}
+.row{gap:3mm}
+.check{border-left:3px solid #efb625;padding-left:4mm;margin-top:2.5mm}
+.check p{font-size:11.4pt}
+table{border-collapse:collapse;width:100%;font-size:11pt;margin-top:2.5mm}
+td,th{border:1px solid #bdd5cc;padding:1.35mm;text-align:center}
+th{background:#ecf6f1;color:#084d40}
+.sml{font-size:10.5pt;color:#456158}
+.teacher .hero{padding-bottom:1.7mm}
+.teacher .hero p{font-size:11.3pt}
+.teacher .green{margin-top:1mm}
+.teacher h2{margin:4mm 0 1.5mm}
+.teacher .item{display:grid;grid-template-columns:35mm auto;gap:3.5mm;padding:2.7mm 0;border-bottom:1px solid #c0dcd2}
+.item p{font-size:11pt}
+.item h3{font-size:12pt}.item aside{font-size:10pt;color:#396661}
+.item p b{font-size:11.5pt}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.cols p,.teacher .warm,.teacher .green,.teacher .green p{font-size:11pt}
+.teacher .green p,.teacher .warm p{line-height:1.62}
+section{padding-top:10mm}
+.hero,.teacher .hero{padding:3.8mm 0 0}
+.hero svg{width:43mm}
+h2,.teacher h2{margin:3.25mm 0 1mm}
+.green,.warm{padding:2mm 3.5mm;margin-top:2mm}
+td,th{padding:1mm}
+.pad{padding:1mm 0 2mm;gap:1.6mm}
+.teacher .item{padding:2.2mm 0;grid-template-columns:32mm auto}
+.marks{margin-top:2mm}
+.teacher .green p,.teacher .warm p,.teacher .item p{line-height:1.54}
+.teacher .cols{gap:4mm}
+.teacher .check{margin-top:1.5mm;margin-bottom:2.8mm}
+</style>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="inkAnimals" viewBox="0 0 250 128">
+ <g stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M4 116Q118 92 247 116" fill="none" stroke="#86bb53"/>
+ <g stroke="#994622">
+ <path d="M50 102v12m-8 1 8-3 8 4m19-14v12m-8 1 8-3 8 4" stroke-width="5" stroke="#dc7621"/>
+ <path fill="#ff5742" d="M45 36Q29 4 53 21Q64-10 73 21Q100 10 86 40Z"/>
+ <rect x="16" y="27" width="94" height="79" rx="38" fill="#ffca45"/>
+ <ellipse cx="67" cy="66" rx="11" ry="5" fill="#f79027"/>
+ <path d="M19 66Q2 68 9 88Q24 90 31 77" fill="#ffab23"/>
+ </g>
+ <g stroke="#8b6858" fill="#fffcf4">
+ <ellipse cx="166" cy="38" rx="12" ry="33" transform="rotate(-11 166 38)"/>
+ <ellipse cx="200" cy="38" rx="12" ry="33" transform="rotate(14 200 38)"/>
+ <path d="M164 18l3 19m38-19-5 19" stroke="#ffa39e" stroke-width="9"/>
+ <rect x="145" y="64" width="75" height="50" rx="22"/>
+ <ellipse cx="183" cy="68" rx="47" ry="33"/>
+ <path d="M171 76q7 7 12-2q5 9 12 2" fill="none"/>
+ <path fill="#ed8677" d="M177 68h12l-6 6Z"/>
+ <ellipse cx="151" cy="107" rx="12" ry="8"/><ellipse cx="172" cy="107" rx="10" ry="9"/><ellipse cx="194" cy="107" rx="10" ry="9"/><ellipse cx="215" cy="107" rx="12" ry="8"/>
+ </g>
+ <g fill="#3c2c25"><circle cx="47" cy="57" r="5"/><circle cx="86" cy="57" r="5"/><circle cx="165" cy="62" r="5"/><circle cx="201" cy="62" r="5"/></g>
+ <path d="M32 69h9m51 0h9m50 4h8m48 0h8" stroke="#ff9786" stroke-width="6"/>
+ </g>
+</symbol>
+</defs></svg>
+<section>
+<header><b><i>02</i> 数学探险号　/　青草农场</b> <span>姓名 <u class="line long"></u>　日期 <u class="line long"></u></span></header>
+<div class="hero"><div><h1>鸡兔同笼 · 我的实验单</h1><p>小屋里有鸡和兔，一共 <b>8 个头、26 只脚</b>。<br>鸡和兔各有几只？</p></div><svg viewBox="0 0 250 128"><use href="#inkAnimals"/></svg></div>
+<div class="green">我先猜有 <u class="line"></u> 只鸡，<u class="line"></u> 只兔。　我猜的总只数是 <u class="line"></u> 只。</div>
+<h2><span class="num">1</span>动手换一换</h2>
+<p>上排的 16 个黄色圆代表 8 只鸡的脚。每把 1 只鸡换成兔，就涂满这格下方的两个虚线圆。数到 26 个有颜色的圆时停手。</p>
+<div class="marks"></div>
+<table>
+<tr><th>操作</th><th>鸡有几只</th><th>兔有几只</th><th>一共几只脚</th><th>还差几只脚</th></tr>
+<tr><td>全是鸡</td><td>8</td><td>0</td><td></td><td></td></tr>
+<tr><td>换了 1 只</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>刚好凑齐</td><td></td><td></td><td>26</td><td>0</td></tr>
+</table>
+<h2><span class="num">2</span>用纸条遮住每格的上面两个圆</h2>
+<p>下面涂满的圆还剩 <u class="line"></u> 个。每 <u class="line"></u> 个为一对，共有 <u class="line"></u> 对。</p>
+<div class="row">这些圆能告诉我兔的只数，因为 <span class="write"></span></div>
+<h2><span class="num">3</span>把操作写成算式</h2>
+<div class="row">先算多出的脚数 <span class="write"></span><span>（只脚）</span></div>
+<div class="row">再算兔的只数 <span class="write"></span><span>（只兔）</span></div>
+<div class="row">最后算鸡的只数 <span class="write"></span><span>（只鸡）</span></div>
+<div class="warm"><b>验算两次</b>　头数 <u class="line"></u> + <u class="line"></u> = 8　　脚数 <u class="line"></u> × 2 + <u class="line"></u> × 4 = 26</div>
+<h2><span class="num">4</span>来到停车棚</h2>
+<p>自行车和三轮车共 9 辆，合起来有 22 个轮子。每换 1 辆多 <u class="line"></u> 个轮子。</p>
+<div class="row">我的算法 <span class="write"></span></div>
+<p>自行车有 <u class="line"></u> 辆，三轮车有 <u class="line"></u> 辆。</p>
+<footer><b>学生实验单</b><span>先摆一摆，再说说每个数表示什么。　 1 / 2</span></footer>
+</section>
+<section class="teacher">
+<header><b><i>02</i> 数学探险号　/　青草农场</b> <span>教师提问页　·　建议 15 分钟</span></header>
+<div class="hero"><div><h1>为什么多出的脚要除以 2？</h1><p>四至六年级　·　假设法　·　准备一条能遮住上排圆的纸条</p></div><svg viewBox="0 0 250 128"><use href="#inkAnimals"/></svg></div>
+<div class="green"><b>本课目标</b>　学生能说明替换时什么不变、什么改变，解释“每次多 2 只脚”，并能把方法用到每次只多 1 个轮子的新问题中。</div>
+<h2>六步带课</h2>
+<div class="item"><aside><h3>1　真实情境</h3>1 分钟</aside><p><b>“如果只能数头，能知道鸡和兔各有几只吗？”</b><br>点开两位动物模特，数脚印。请学生指出小屋里已知的两个总数。</p></div>
+<div class="item"><aside><h3>2　大胆猜想</h3>1 分钟</aside><p><b>“你猜有几只兔？那鸡还剩几只？”</b><br>让两位学生摆出不同猜想，都要保留 8 个位置。先记录，再验证。</p></div>
+<div class="item"><aside><h3>3　亲手操作</h3>3 分钟</aside><p><b>“全是鸡时有多少只脚？换一次之后呢？”</b><br>先摆 8 只鸡。换 1 只，脚从 16 变到 18。凑到 26 只脚后，多换 1 只再撤回，观察脚数怎样变化。</p></div>
+<div class="item"><aside><h3>4　发现规律</h3>3 分钟</aside><p><b>“每只都遮住两枚脚印，谁的脚印还有剩？”</b><br>盖住上排圆。剩下 10 枚，分成 5 对，每一对都能指回一只兔。</p></div>
+<div class="item"><aside><h3>5　抽象公式</h3>3 分钟</aside><p><b>“算式里的 10 和 2 分别代表什么？”</b><br>26 − 8 × 2 = 10（只脚），10 ÷ (4 − 2) = 5（只兔），8 − 5 = 3（只鸡）。让学生把答案代回两个条件。</p></div>
+<div class="item"><aside><h3>6　迁移挑战</h3>4 分钟</aside><p><b>“车轮题还能直接除以 2 吗？”</b><br>比较 4 − 2 与 3 − 2。说一说，每次替换后增加的数量有什么变化？</p></div>
+<h2>听到这些回答时</h2>
+<div class="cols"><div class="check"><h3>“兔有 4 只脚，就除以 4。”</h3><p>请他指着一格的 4 个圆，找出已算过的 2 个圆。追问还剩几个。</p></div><div class="check"><h3>“5 只鸡、3 只兔，一共也是 8 只。”</h3><p>先肯定头数。再让他算 5 × 2 + 3 × 4 = 22，找出还差的 4 只脚。</p></div></div>
+<div class="warm"><b>迁移题参考</b><p>10 个头、32 只脚。兔有 (32 − 10 × 2) ÷ 2 = 6 只，鸡有 4 只。<br>9 辆车、22 个轮子。三轮车有 (22 − 9 × 2) ÷ 1 = 4 辆，自行车有 5 辆。</p></div>
+<footer><b>课后追问</b><span>试试全是兔。多算的 6 只脚，能告诉你有几只鸡？　 2 / 2</span></footer>
+</section>
+<script>document.querySelector('.marks').innerHTML=Array.from({length:8},(_,i)=>'<div class="pad"><span>'+(i+1)+'</span><b><i></i><i></i></b><b><i></i><i></i></b></div>').join('')</script>
+</html>

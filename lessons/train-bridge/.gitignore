@@ -1,0 +1,5 @@
+node_modules/
+dist/
+offline/
+checks/
+.DS_Store

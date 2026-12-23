@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ace6ff">
+<title>鸡兔同笼 · 六步互动课｜数学探险号</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<main>
+<div id="land" aria-hidden="true">/*LAND*/</div>
+<canvas id="world" aria-hidden="true"></canvas>
+<header><div class="brand">
+<svg viewBox="0 0 66 66" width="61" aria-hidden="true">
+ <g transform="rotate(-7 33 33)" stroke-linecap="round" stroke-linejoin="round">
+ <circle cx="31" cy="34" r="29" fill="#ffcf3a" stroke="#fffbeb" stroke-width="3"/>
+ <g fill="#fff"><circle cx="37" cy="14" r="5"/><circle cx="45" cy="9" r="6"/><circle cx="53" cy="7" r="5"/></g>
+ <path d="M38 14h9l-1 12H39Z" fill="#153551"/><rect x="36" y="13" width="13" height="5" rx="2" fill="#233e5c"/>
+ <rect x="13" y="20" width="21" height="24" rx="3" fill="#ed462b"/><path d="M14 21h19" stroke="#163554" stroke-width="6"/>
+ <rect x="18" y="25" width="11" height="10" rx="2" fill="#93e2fa" stroke="#ffebbb" stroke-width="2"/>
+ <rect x="31" y="25" width="22" height="18" rx="4" fill="#f44e25"/>
+ <path d="M36 26v14m10-14v14" stroke="#ffcd45" stroke-width="3"/>
+ <path d="M50 27v14" stroke="#153551" stroke-width="6"/>
+ <path d="M12 43h40l5 6" fill="none" stroke="#153551" stroke-width="5"/>
+ <g fill="#294258" stroke="#ffecd5" stroke-width="2"><circle cx="22" cy="48" r="8"/><circle cx="42" cy="48" r="8"/></g>
+ <path d="M22 48h20" stroke="#ffb52d" stroke-width="3"/>
+ </g>
+</svg>
+<div><small>数学探险号</small><strong>鸡兔同笼</strong></div>
+</div>
+
+<nav aria-label="课程环节"></nav>
+<div class="tools">
+<button data-act="lab" aria-label="自由实验" id="lab"><i data-i="flask"></i><span>自由实验</span></button>
+<button data-act="sound" aria-label="声音设置" aria-expanded="false"><i data-i="voice"></i></button>
+<button data-act="full" aria-label="全屏"><i data-i="full"></i></button>
+<div id="soundbox" hidden></div>
+</div>
+</header>
+<section id="topic"><div><h1></h1><button class="listen" data-act="voice" aria-label="听讲解"><i data-i="sound"></i></button></div><div id="facts"></div></section>
+<div id="field"></div>
+<section id="dock">
+<div class="talk"><svg id="fox" viewBox="0 0 100 100" aria-hidden="true">
+<g stroke="#723f24" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 97Q19 68 49 68T79 97" fill="#1c5184"/><path d="m34 76 15 21 15-21" fill="#fffae6"/>
+<path d="m49 87-10-4 5-5 6 5 7-5 4 5-7 4 2 7H46Z" fill="#ed462e"/>
+<path d="M16 48Q4 32 7 14Q10 8 30 26Q45 19 67 25Q90 4 92 16T86 49L95 64Q77 83 50 83Q20 81 6 65Z" fill="#f2872f"/>
+<path d="M16 39 12 21 27 31M74 31 86 21 83 39" fill="#7c3926" stroke="none"/>
+<path d="M9 64Q21 55 39 65Q51 52 61 65Q78 54 92 64Q70 82 50 81Q30 81 9 64" fill="#fff3d6" stroke="none"/>
+<path d="M42 70Q50 79 58 70" fill="#fc817a"/>
+<path d="M41 69Q47 74 50 68Q53 74 59 69" fill="none"/>
+<path d="M45 63Q50 61 55 63Q50 70 45 63" fill="#322842"/>
+<g id="eyes" stroke="none" fill="#332731"><ellipse cx="32" cy="53" rx="4.5" ry="6.5"/><ellipse cx="68" cy="53" rx="4.5" ry="6.5"/><g fill="white"><circle cx="33.5" cy="51" r="1.9"/><circle cx="69.5" cy="51" r="1.9"/></g></g>
+<path d="M26 44q4-4 8-2m31 0q4-2 9 2" fill="none"/>
+<path d="M20 60h6m48 0h6" stroke="#ee6346" stroke-width="4"/>
+<g transform="rotate(-7 47 22)" stroke="#123554">
+<path d="M24 29Q5 12 32 6Q57-2 76 10Q86 15 73 28" fill="#29669b"/>
+<path d="M24 24Q47 18 73 23V31H24Z" fill="#ffca35"/>
+<path d="M24 31Q52 25 73 30Q66 38 49 37T24 31" fill="#153959"/>
+<circle cx="49" cy="19" r="8" fill="#ffce42"/>
+<path d="M46 17h6m-6 4h6" stroke="#ad5a0f"/>
+</g>
+<ellipse cx="23" cy="93" rx="11" ry="6" fill="#ffda9c"/><ellipse cx="77" cy="93" rx="11" ry="6" fill="#ffda9c"/>
+</g>
+</svg>
+<div id="hint" role="status"></div></div>
+<div id="deck"></div>
+</section>
+<dialog id="film"><div><strong>鸡兔同笼 · 动画回顾</strong><button data-act="close" aria-label="关闭动画">×</button></div><video playsinline controls preload="none" aria-label="带中文字幕的动画讲解"></video></dialog>
+</main>
+<script>/*CODE*/</script>
+</body>
+</html>
